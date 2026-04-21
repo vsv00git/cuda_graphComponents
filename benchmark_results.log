@@ -1,0 +1,1033 @@
+Запуск: Tue 04/21/2026 10:23:27.08 
+Файл: er_10k_150k_dense.txt 
+Parallel reliability study
+  scenarios : 7
+  samples   : 256
+  repeats   : 1
+  p         : 0.950
+  OpenMP    : max_threads=12, active_threads=12
+  CUDA      : enabled
+
+random / n=64,d=4  (n=64, m=128)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.976562  avg_ms=0.383  speedup=1.000x
+    OpenMP BFS               estimate=0.976562  avg_ms=0.452  speedup=0.846x
+    OpenMP Union-Find        estimate=0.976562  avg_ms=0.086  speedup=4.432x
+    OpenMP Shiloach-Vishkin  estimate=0.976562  avg_ms=0.133  speedup=2.878x
+    Serial MC BFS            estimate=0.976562  avg_ms=1.072  speedup=1.000x
+    OpenMP MC BFS            estimate=0.976562  avg_ms=0.408  speedup=2.628x
+    CUDA Union-Find          estimate=0.976562  avg_ms=0.186  speedup=2.051x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.976562  avg_ms=0.428  speedup=0.894x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.976562  avg_ms=1.283  speedup=0.835x  compute_ms=1.283  overhead_ms=0.000  overhead_pct=0.0
+random / n=96,d=6  (n=96, m=288)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=1.000000  avg_ms=0.499  speedup=1.000x
+    OpenMP BFS               estimate=1.000000  avg_ms=0.434  speedup=1.148x
+    OpenMP Union-Find        estimate=1.000000  avg_ms=0.105  speedup=4.740x
+    OpenMP Shiloach-Vishkin  estimate=1.000000  avg_ms=0.237  speedup=2.101x
+    Serial MC BFS            estimate=1.000000  avg_ms=1.622  speedup=1.000x
+    OpenMP MC BFS            estimate=1.000000  avg_ms=0.466  speedup=3.477x
+    CUDA Union-Find          estimate=1.000000  avg_ms=0.183  speedup=2.730x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=1.000000  avg_ms=0.444  speedup=1.122x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=1.000000  avg_ms=0.985  speedup=1.647x  compute_ms=0.985  overhead_ms=0.000  overhead_pct=0.0
+lattice / 8x8  (n=64, m=112)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.984375  avg_ms=0.178  speedup=1.000x
+    OpenMP BFS               estimate=0.984375  avg_ms=0.867  speedup=0.205x
+    OpenMP Union-Find        estimate=0.984375  avg_ms=0.064  speedup=2.796x
+    OpenMP Shiloach-Vishkin  estimate=0.984375  avg_ms=0.120  speedup=1.485x
+    Serial MC BFS            estimate=0.984375  avg_ms=1.394  speedup=1.000x
+    OpenMP MC BFS            estimate=0.984375  avg_ms=0.605  speedup=2.303x
+    CUDA Union-Find          estimate=0.984375  avg_ms=0.134  speedup=1.327x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.984375  avg_ms=0.429  speedup=0.415x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.984375  avg_ms=2.340  speedup=0.596x  compute_ms=2.340  overhead_ms=0.000  overhead_pct=0.0
+lattice / 10x10  (n=100, m=180)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.980469  avg_ms=0.324  speedup=1.000x
+    OpenMP BFS               estimate=0.980469  avg_ms=1.075  speedup=0.302x
+    OpenMP Union-Find        estimate=0.980469  avg_ms=0.090  speedup=3.585x
+    OpenMP Shiloach-Vishkin  estimate=0.980469  avg_ms=0.138  speedup=2.347x
+    Serial MC BFS            estimate=0.980469  avg_ms=1.984  speedup=1.000x
+    OpenMP MC BFS            estimate=0.980469  avg_ms=1.076  speedup=1.844x
+    CUDA Union-Find          estimate=0.980469  avg_ms=0.154  speedup=2.102x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.980469  avg_ms=0.495  speedup=0.656x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.980469  avg_ms=2.737  speedup=0.725x  compute_ms=2.737  overhead_ms=0.000  overhead_pct=0.0
+scalable / scale=6,epv=4  (n=64, m=256)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.851562  avg_ms=0.368  speedup=1.000x
+    OpenMP BFS               estimate=0.851562  avg_ms=0.500  speedup=0.736x
+    OpenMP Union-Find        estimate=0.851562  avg_ms=0.131  speedup=2.810x
+    OpenMP Shiloach-Vishkin  estimate=0.851562  avg_ms=0.181  speedup=2.029x
+    Serial MC BFS            estimate=0.851562  avg_ms=0.881  speedup=1.000x
+    OpenMP MC BFS            estimate=0.851562  avg_ms=0.469  speedup=1.879x
+    CUDA Union-Find          estimate=0.851562  avg_ms=0.151  speedup=2.434x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.851562  avg_ms=0.798  speedup=0.461x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.851562  avg_ms=0.945  speedup=0.932x  compute_ms=0.945  overhead_ms=0.000  overhead_pct=0.0
+scalable / scale=7,epv=4  (n=128, m=512)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.726562  avg_ms=0.786  speedup=1.000x
+    OpenMP BFS               estimate=0.726562  avg_ms=0.659  speedup=1.193x
+    OpenMP Union-Find        estimate=0.726562  avg_ms=0.236  speedup=3.324x
+    OpenMP Shiloach-Vishkin  estimate=0.726562  avg_ms=0.354  speedup=2.217x
+    Serial MC BFS            estimate=0.726562  avg_ms=1.555  speedup=1.000x
+    OpenMP MC BFS            estimate=0.726562  avg_ms=0.626  speedup=2.483x
+    CUDA Union-Find          estimate=0.726562  avg_ms=0.210  speedup=3.739x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.726562  avg_ms=0.375  speedup=2.095x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.726562  avg_ms=1.135  speedup=1.370x  compute_ms=1.135  overhead_ms=0.000  overhead_pct=0.0
+real / er_10k_150k_dense.txt  (n=10000, m=150000)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=1.000000  avg_ms=184.520  speedup=1.000x
+    OpenMP BFS               estimate=1.000000  avg_ms=56.642  speedup=3.258x
+    OpenMP Union-Find        estimate=1.000000  avg_ms=65.097  speedup=2.835x
+    OpenMP Shiloach-Vishkin  estimate=1.000000  avg_ms=82.466  speedup=2.238x
+    Serial MC BFS            estimate=1.000000  avg_ms=185.904  speedup=1.000x
+    OpenMP MC BFS            estimate=1.000000  avg_ms=70.513  speedup=2.636x
+    CUDA Union-Find          estimate=1.000000  avg_ms=30.801  speedup=5.991x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=1.000000  avg_ms=24.009  speedup=7.685x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=1.000000  avg_ms=21.610  speedup=8.603x  compute_ms=21.610  overhead_ms=0.000  overhead_pct=0.0
+Файл: er_10k_30k_sparse.txt 
+Parallel reliability study
+  scenarios : 7
+  samples   : 256
+  repeats   : 1
+  p         : 0.950
+  OpenMP    : max_threads=12, active_threads=12
+  CUDA      : enabled
+
+random / n=64,d=4  (n=64, m=128)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.976562  avg_ms=0.327  speedup=1.000x
+    OpenMP BFS               estimate=0.976562  avg_ms=0.463  speedup=0.706x
+    OpenMP Union-Find        estimate=0.976562  avg_ms=0.043  speedup=7.530x
+    OpenMP Shiloach-Vishkin  estimate=0.976562  avg_ms=0.079  speedup=4.131x
+    Serial MC BFS            estimate=0.976562  avg_ms=1.089  speedup=1.000x
+    OpenMP MC BFS            estimate=0.976562  avg_ms=0.286  speedup=3.802x
+    CUDA Union-Find          estimate=0.976562  avg_ms=0.223  speedup=1.466x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.976562  avg_ms=0.469  speedup=0.697x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.976562  avg_ms=1.378  speedup=0.791x  compute_ms=1.377  overhead_ms=0.000  overhead_pct=0.0
+random / n=96,d=6  (n=96, m=288)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=1.000000  avg_ms=0.501  speedup=1.000x
+    OpenMP BFS               estimate=1.000000  avg_ms=0.887  speedup=0.564x
+    OpenMP Union-Find        estimate=1.000000  avg_ms=0.173  speedup=2.893x
+    OpenMP Shiloach-Vishkin  estimate=1.000000  avg_ms=0.261  speedup=1.920x
+    Serial MC BFS            estimate=1.000000  avg_ms=1.481  speedup=1.000x
+    OpenMP MC BFS            estimate=1.000000  avg_ms=0.347  speedup=4.269x
+    CUDA Union-Find          estimate=1.000000  avg_ms=0.216  speedup=2.319x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=1.000000  avg_ms=0.439  speedup=1.142x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=1.000000  avg_ms=1.123  speedup=1.319x  compute_ms=1.123  overhead_ms=0.000  overhead_pct=0.0
+lattice / 8x8  (n=64, m=112)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.984375  avg_ms=0.177  speedup=1.000x
+    OpenMP BFS               estimate=0.984375  avg_ms=0.604  speedup=0.293x
+    OpenMP Union-Find        estimate=0.984375  avg_ms=0.060  speedup=2.945x
+    OpenMP Shiloach-Vishkin  estimate=0.984375  avg_ms=0.110  speedup=1.601x
+    Serial MC BFS            estimate=0.984375  avg_ms=1.375  speedup=1.000x
+    OpenMP MC BFS            estimate=0.984375  avg_ms=0.480  speedup=2.866x
+    CUDA Union-Find          estimate=0.984375  avg_ms=0.169  speedup=1.046x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.984375  avg_ms=0.521  speedup=0.339x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.984375  avg_ms=2.817  speedup=0.488x  compute_ms=2.817  overhead_ms=0.000  overhead_pct=0.0
+lattice / 10x10  (n=100, m=180)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.980469  avg_ms=0.266  speedup=1.000x
+    OpenMP BFS               estimate=0.980469  avg_ms=1.490  speedup=0.179x
+    OpenMP Union-Find        estimate=0.980469  avg_ms=0.091  speedup=2.921x
+    OpenMP Shiloach-Vishkin  estimate=0.980469  avg_ms=0.158  speedup=1.685x
+    Serial MC BFS            estimate=0.980469  avg_ms=2.458  speedup=1.000x
+    OpenMP MC BFS            estimate=0.980469  avg_ms=0.597  speedup=4.120x
+    CUDA Union-Find          estimate=0.980469  avg_ms=0.170  speedup=1.568x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.980469  avg_ms=0.539  speedup=0.494x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.980469  avg_ms=3.073  speedup=0.800x  compute_ms=3.073  overhead_ms=0.000  overhead_pct=0.0
+scalable / scale=6,epv=4  (n=64, m=256)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.851562  avg_ms=0.301  speedup=1.000x
+    OpenMP BFS               estimate=0.851562  avg_ms=0.513  speedup=0.586x
+    OpenMP Union-Find        estimate=0.851562  avg_ms=0.130  speedup=2.317x
+    OpenMP Shiloach-Vishkin  estimate=0.851562  avg_ms=0.209  speedup=1.439x
+    Serial MC BFS            estimate=0.851562  avg_ms=0.889  speedup=1.000x
+    OpenMP MC BFS            estimate=0.851562  avg_ms=0.278  speedup=3.196x
+    CUDA Union-Find          estimate=0.851562  avg_ms=0.172  speedup=1.752x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.851562  avg_ms=0.410  speedup=0.733x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.851562  avg_ms=0.909  speedup=0.978x  compute_ms=0.909  overhead_ms=0.000  overhead_pct=0.0
+scalable / scale=7,epv=4  (n=128, m=512)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.726562  avg_ms=0.708  speedup=1.000x
+    OpenMP BFS               estimate=0.726562  avg_ms=0.922  speedup=0.769x
+    OpenMP Union-Find        estimate=0.726562  avg_ms=0.293  speedup=2.421x
+    OpenMP Shiloach-Vishkin  estimate=0.726562  avg_ms=0.427  speedup=1.658x
+    Serial MC BFS            estimate=0.726562  avg_ms=1.564  speedup=1.000x
+    OpenMP MC BFS            estimate=0.726562  avg_ms=0.459  speedup=3.407x
+    CUDA Union-Find          estimate=0.726562  avg_ms=0.234  speedup=3.027x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.726562  avg_ms=0.485  speedup=1.461x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.726562  avg_ms=1.415  speedup=1.106x  compute_ms=1.414  overhead_ms=0.000  overhead_pct=0.0
+real / er_10k_30k_sparse.txt  (n=10000, m=30000)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.000000  avg_ms=82.716  speedup=1.000x
+    OpenMP BFS               estimate=0.000000  avg_ms=18.590  speedup=4.449x
+    OpenMP Union-Find        estimate=0.000000  avg_ms=13.283  speedup=6.227x
+    OpenMP Shiloach-Vishkin  estimate=0.000000  avg_ms=17.382  speedup=4.759x
+    Serial MC BFS            estimate=0.000000  avg_ms=95.326  speedup=1.000x
+    OpenMP MC BFS            estimate=0.000000  avg_ms=26.266  speedup=3.629x
+    CUDA Union-Find          estimate=0.000000  avg_ms=8.521  speedup=9.707x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.000000  avg_ms=11.484  speedup=7.203x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.000000  avg_ms=16.058  speedup=5.936x  compute_ms=16.058  overhead_ms=0.000  overhead_pct=0.0
+Файл: er_1k_10k_dense.txt 
+Parallel reliability study
+  scenarios : 7
+  samples   : 256
+  repeats   : 1
+  p         : 0.950
+  OpenMP    : max_threads=12, active_threads=12
+  CUDA      : enabled
+
+random / n=64,d=4  (n=64, m=128)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.976562  avg_ms=0.325  speedup=1.000x
+    OpenMP BFS               estimate=0.976562  avg_ms=0.516  speedup=0.630x
+    OpenMP Union-Find        estimate=0.976562  avg_ms=0.044  speedup=7.330x
+    OpenMP Shiloach-Vishkin  estimate=0.976562  avg_ms=0.078  speedup=4.152x
+    Serial MC BFS            estimate=0.976562  avg_ms=1.085  speedup=1.000x
+    OpenMP MC BFS            estimate=0.976562  avg_ms=0.332  speedup=3.266x
+    CUDA Union-Find          estimate=0.976562  avg_ms=0.223  speedup=1.455x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.976562  avg_ms=0.435  speedup=0.747x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.976562  avg_ms=1.377  speedup=0.787x  compute_ms=1.377  overhead_ms=0.000  overhead_pct=0.0
+random / n=96,d=6  (n=96, m=288)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=1.000000  avg_ms=0.578  speedup=1.000x
+    OpenMP BFS               estimate=1.000000  avg_ms=0.774  speedup=0.746x
+    OpenMP Union-Find        estimate=1.000000  avg_ms=0.170  speedup=3.407x
+    OpenMP Shiloach-Vishkin  estimate=1.000000  avg_ms=0.256  speedup=2.260x
+    Serial MC BFS            estimate=1.000000  avg_ms=1.364  speedup=1.000x
+    OpenMP MC BFS            estimate=1.000000  avg_ms=0.377  speedup=3.621x
+    CUDA Union-Find          estimate=1.000000  avg_ms=0.218  speedup=2.652x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=1.000000  avg_ms=0.467  speedup=1.236x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=1.000000  avg_ms=1.141  speedup=1.195x  compute_ms=1.141  overhead_ms=0.000  overhead_pct=0.0
+lattice / 8x8  (n=64, m=112)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.984375  avg_ms=0.176  speedup=1.000x
+    OpenMP BFS               estimate=0.984375  avg_ms=0.865  speedup=0.203x
+    OpenMP Union-Find        estimate=0.984375  avg_ms=0.062  speedup=2.838x
+    OpenMP Shiloach-Vishkin  estimate=0.984375  avg_ms=0.116  speedup=1.520x
+    Serial MC BFS            estimate=0.984375  avg_ms=1.437  speedup=1.000x
+    OpenMP MC BFS            estimate=0.984375  avg_ms=0.456  speedup=3.154x
+    CUDA Union-Find          estimate=0.984375  avg_ms=0.300  speedup=0.585x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.984375  avg_ms=0.435  speedup=0.404x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.984375  avg_ms=2.444  speedup=0.588x  compute_ms=2.444  overhead_ms=0.000  overhead_pct=0.0
+lattice / 10x10  (n=100, m=180)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.980469  avg_ms=0.262  speedup=1.000x
+    OpenMP BFS               estimate=0.980469  avg_ms=1.116  speedup=0.235x
+    OpenMP Union-Find        estimate=0.980469  avg_ms=0.086  speedup=3.032x
+    OpenMP Shiloach-Vishkin  estimate=0.980469  avg_ms=0.155  speedup=1.683x
+    Serial MC BFS            estimate=0.980469  avg_ms=2.075  speedup=1.000x
+    OpenMP MC BFS            estimate=0.980469  avg_ms=0.743  speedup=2.792x
+    CUDA Union-Find          estimate=0.980469  avg_ms=0.157  speedup=1.663x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.980469  avg_ms=0.609  speedup=0.430x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.980469  avg_ms=3.221  speedup=0.644x  compute_ms=3.221  overhead_ms=0.000  overhead_pct=0.0
+scalable / scale=6,epv=4  (n=64, m=256)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.851562  avg_ms=0.294  speedup=1.000x
+    OpenMP BFS               estimate=0.851562  avg_ms=0.491  speedup=0.598x
+    OpenMP Union-Find        estimate=0.851562  avg_ms=0.148  speedup=1.978x
+    OpenMP Shiloach-Vishkin  estimate=0.851562  avg_ms=0.208  speedup=1.414x
+    Serial MC BFS            estimate=0.851562  avg_ms=1.137  speedup=1.000x
+    OpenMP MC BFS            estimate=0.851562  avg_ms=0.378  speedup=3.008x
+    CUDA Union-Find          estimate=0.851562  avg_ms=0.173  speedup=1.697x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.851562  avg_ms=0.427  speedup=0.688x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.851562  avg_ms=0.915  speedup=1.244x  compute_ms=0.915  overhead_ms=0.000  overhead_pct=0.0
+scalable / scale=7,epv=4  (n=128, m=512)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.726562  avg_ms=0.673  speedup=1.000x
+    OpenMP BFS               estimate=0.726562  avg_ms=0.666  speedup=1.010x
+    OpenMP Union-Find        estimate=0.726562  avg_ms=0.273  speedup=2.463x
+    OpenMP Shiloach-Vishkin  estimate=0.726562  avg_ms=0.396  speedup=1.700x
+    Serial MC BFS            estimate=0.726562  avg_ms=1.554  speedup=1.000x
+    OpenMP MC BFS            estimate=0.726562  avg_ms=0.437  speedup=3.557x
+    CUDA Union-Find          estimate=0.726562  avg_ms=0.247  speedup=2.727x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.726562  avg_ms=0.463  speedup=1.454x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.726562  avg_ms=1.309  speedup=1.188x  compute_ms=1.308  overhead_ms=0.000  overhead_pct=0.0
+real / er_1k_10k_dense.txt  (n=1000, m=10000)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=1.000000  avg_ms=12.987  speedup=1.000x
+    OpenMP BFS               estimate=1.000000  avg_ms=3.690  speedup=3.519x
+    OpenMP Union-Find        estimate=1.000000  avg_ms=3.555  speedup=3.653x
+    OpenMP Shiloach-Vishkin  estimate=1.000000  avg_ms=4.029  speedup=3.223x
+    Serial MC BFS            estimate=1.000000  avg_ms=14.114  speedup=1.000x
+    OpenMP MC BFS            estimate=1.000000  avg_ms=4.716  speedup=2.993x
+    CUDA Union-Find          estimate=1.000000  avg_ms=2.472  speedup=5.255x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=1.000000  avg_ms=2.215  speedup=5.864x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=1.000000  avg_ms=4.135  speedup=3.413x  compute_ms=4.135  overhead_ms=0.000  overhead_pct=0.0
+Файл: er_1k_2k_sparse.txt 
+Parallel reliability study
+  scenarios : 7
+  samples   : 256
+  repeats   : 1
+  p         : 0.950
+  OpenMP    : max_threads=12, active_threads=12
+  CUDA      : enabled
+
+random / n=64,d=4  (n=64, m=128)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.976562  avg_ms=0.320  speedup=1.000x
+    OpenMP BFS               estimate=0.976562  avg_ms=0.516  speedup=0.620x
+    OpenMP Union-Find        estimate=0.976562  avg_ms=0.058  speedup=5.556x
+    OpenMP Shiloach-Vishkin  estimate=0.976562  avg_ms=0.078  speedup=4.092x
+    Serial MC BFS            estimate=0.976562  avg_ms=1.071  speedup=1.000x
+    OpenMP MC BFS            estimate=0.976562  avg_ms=0.289  speedup=3.699x
+    CUDA Union-Find          estimate=0.976562  avg_ms=0.227  speedup=1.411x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.976562  avg_ms=0.462  speedup=0.693x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.976562  avg_ms=1.399  speedup=0.765x  compute_ms=1.399  overhead_ms=0.000  overhead_pct=0.0
+random / n=96,d=6  (n=96, m=288)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=1.000000  avg_ms=0.487  speedup=1.000x
+    OpenMP BFS               estimate=1.000000  avg_ms=1.063  speedup=0.458x
+    OpenMP Union-Find        estimate=1.000000  avg_ms=0.202  speedup=2.409x
+    OpenMP Shiloach-Vishkin  estimate=1.000000  avg_ms=0.255  speedup=1.909x
+    Serial MC BFS            estimate=1.000000  avg_ms=1.352  speedup=1.000x
+    OpenMP MC BFS            estimate=1.000000  avg_ms=0.382  speedup=3.537x
+    CUDA Union-Find          estimate=1.000000  avg_ms=0.213  speedup=2.281x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=1.000000  avg_ms=0.455  speedup=1.071x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=1.000000  avg_ms=1.136  speedup=1.190x  compute_ms=1.136  overhead_ms=0.000  overhead_pct=0.0
+lattice / 8x8  (n=64, m=112)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.984375  avg_ms=0.174  speedup=1.000x
+    OpenMP BFS               estimate=0.984375  avg_ms=0.711  speedup=0.244x
+    OpenMP Union-Find        estimate=0.984375  avg_ms=0.061  speedup=2.834x
+    OpenMP Shiloach-Vishkin  estimate=0.984375  avg_ms=0.116  speedup=1.504x
+    Serial MC BFS            estimate=0.984375  avg_ms=1.414  speedup=1.000x
+    OpenMP MC BFS            estimate=0.984375  avg_ms=0.454  speedup=3.116x
+    CUDA Union-Find          estimate=0.984375  avg_ms=0.150  speedup=1.154x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.984375  avg_ms=0.392  speedup=0.443x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.984375  avg_ms=2.539  speedup=0.557x  compute_ms=2.539  overhead_ms=0.000  overhead_pct=0.0
+lattice / 10x10  (n=100, m=180)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.980469  avg_ms=0.259  speedup=1.000x
+    OpenMP BFS               estimate=0.980469  avg_ms=1.087  speedup=0.239x
+    OpenMP Union-Find        estimate=0.980469  avg_ms=0.089  speedup=2.923x
+    OpenMP Shiloach-Vishkin  estimate=0.980469  avg_ms=0.157  speedup=1.656x
+    Serial MC BFS            estimate=0.980469  avg_ms=2.067  speedup=1.000x
+    OpenMP MC BFS            estimate=0.980469  avg_ms=0.628  speedup=3.293x
+    CUDA Union-Find          estimate=0.980469  avg_ms=0.160  speedup=1.626x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.980469  avg_ms=0.559  speedup=0.464x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.980469  avg_ms=2.993  speedup=0.691x  compute_ms=2.993  overhead_ms=0.000  overhead_pct=0.0
+scalable / scale=6,epv=4  (n=64, m=256)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.851562  avg_ms=0.312  speedup=1.000x
+    OpenMP BFS               estimate=0.851562  avg_ms=0.498  speedup=0.628x
+    OpenMP Union-Find        estimate=0.851562  avg_ms=0.136  speedup=2.305x
+    OpenMP Shiloach-Vishkin  estimate=0.851562  avg_ms=0.222  speedup=1.409x
+    Serial MC BFS            estimate=0.851562  avg_ms=0.899  speedup=1.000x
+    OpenMP MC BFS            estimate=0.851562  avg_ms=0.302  speedup=2.975x
+    CUDA Union-Find          estimate=0.851562  avg_ms=0.171  speedup=1.825x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.851562  avg_ms=0.449  speedup=0.696x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.851562  avg_ms=1.004  speedup=0.896x  compute_ms=1.004  overhead_ms=0.000  overhead_pct=0.0
+scalable / scale=7,epv=4  (n=128, m=512)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.726562  avg_ms=0.641  speedup=1.000x
+    OpenMP BFS               estimate=0.726562  avg_ms=1.032  speedup=0.621x
+    OpenMP Union-Find        estimate=0.726562  avg_ms=0.287  speedup=2.233x
+    OpenMP Shiloach-Vishkin  estimate=0.726562  avg_ms=0.284  speedup=2.254x
+    Serial MC BFS            estimate=0.726562  avg_ms=1.570  speedup=1.000x
+    OpenMP MC BFS            estimate=0.726562  avg_ms=0.437  speedup=3.591x
+    CUDA Union-Find          estimate=0.726562  avg_ms=0.250  speedup=2.568x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.726562  avg_ms=0.422  speedup=1.520x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.726562  avg_ms=1.241  speedup=1.265x  compute_ms=1.241  overhead_ms=0.000  overhead_pct=0.0
+real / er_1k_2k_sparse.txt  (n=1000, m=2000)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.023438  avg_ms=6.423  speedup=1.000x
+    OpenMP BFS               estimate=0.023438  avg_ms=2.979  speedup=2.156x
+    OpenMP Union-Find        estimate=0.023438  avg_ms=1.073  speedup=5.984x
+    OpenMP Shiloach-Vishkin  estimate=0.023438  avg_ms=1.117  speedup=5.749x
+    Serial MC BFS            estimate=0.023438  avg_ms=9.376  speedup=1.000x
+    OpenMP MC BFS            estimate=0.023438  avg_ms=1.712  speedup=5.476x
+    CUDA Union-Find          estimate=0.023438  avg_ms=0.695  speedup=9.240x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.023438  avg_ms=1.567  speedup=4.099x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.023438  avg_ms=5.346  speedup=1.754x  compute_ms=5.346  overhead_ms=0.000  overhead_pct=0.0
+Файл: lattice_10x1000.txt 
+Parallel reliability study
+  scenarios : 7
+  samples   : 256
+  repeats   : 1
+  p         : 0.950
+  OpenMP    : max_threads=12, active_threads=12
+  CUDA      : enabled
+
+random / n=64,d=4  (n=64, m=128)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.976562  avg_ms=0.335  speedup=1.000x
+    OpenMP BFS               estimate=0.976562  avg_ms=0.506  speedup=0.663x
+    OpenMP Union-Find        estimate=0.976562  avg_ms=0.044  speedup=7.569x
+    OpenMP Shiloach-Vishkin  estimate=0.976562  avg_ms=0.084  speedup=4.011x
+    Serial MC BFS            estimate=0.976562  avg_ms=1.075  speedup=1.000x
+    OpenMP MC BFS            estimate=0.976562  avg_ms=0.276  speedup=3.894x
+    CUDA Union-Find          estimate=0.976562  avg_ms=0.204  speedup=1.646x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.976562  avg_ms=0.427  speedup=0.785x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.976562  avg_ms=1.247  speedup=0.862x  compute_ms=1.247  overhead_ms=0.000  overhead_pct=0.0
+random / n=96,d=6  (n=96, m=288)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=1.000000  avg_ms=0.493  speedup=1.000x
+    OpenMP BFS               estimate=1.000000  avg_ms=0.780  speedup=0.632x
+    OpenMP Union-Find        estimate=1.000000  avg_ms=0.177  speedup=2.784x
+    OpenMP Shiloach-Vishkin  estimate=1.000000  avg_ms=0.267  speedup=1.849x
+    Serial MC BFS            estimate=1.000000  avg_ms=1.658  speedup=1.000x
+    OpenMP MC BFS            estimate=1.000000  avg_ms=0.342  speedup=4.845x
+    CUDA Union-Find          estimate=1.000000  avg_ms=0.175  speedup=2.814x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=1.000000  avg_ms=0.420  speedup=1.174x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=1.000000  avg_ms=0.977  speedup=1.697x  compute_ms=0.977  overhead_ms=0.000  overhead_pct=0.0
+lattice / 8x8  (n=64, m=112)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.984375  avg_ms=0.174  speedup=1.000x
+    OpenMP BFS               estimate=0.984375  avg_ms=0.857  speedup=0.203x
+    OpenMP Union-Find        estimate=0.984375  avg_ms=0.061  speedup=2.832x
+    OpenMP Shiloach-Vishkin  estimate=0.984375  avg_ms=0.110  speedup=1.575x
+    Serial MC BFS            estimate=0.984375  avg_ms=1.380  speedup=1.000x
+    OpenMP MC BFS            estimate=0.984375  avg_ms=0.447  speedup=3.086x
+    CUDA Union-Find          estimate=0.984375  avg_ms=0.130  speedup=1.332x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.984375  avg_ms=0.392  speedup=0.443x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.984375  avg_ms=2.042  speedup=0.676x  compute_ms=2.041  overhead_ms=0.000  overhead_pct=0.0
+lattice / 10x10  (n=100, m=180)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.980469  avg_ms=0.260  speedup=1.000x
+    OpenMP BFS               estimate=0.980469  avg_ms=1.158  speedup=0.224x
+    OpenMP Union-Find        estimate=0.980469  avg_ms=0.088  speedup=2.940x
+    OpenMP Shiloach-Vishkin  estimate=0.980469  avg_ms=0.159  speedup=1.634x
+    Serial MC BFS            estimate=0.980469  avg_ms=2.015  speedup=1.000x
+    OpenMP MC BFS            estimate=0.980469  avg_ms=0.589  speedup=3.420x
+    CUDA Union-Find          estimate=0.980469  avg_ms=0.133  speedup=1.954x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.980469  avg_ms=0.485  speedup=0.536x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.980469  avg_ms=2.583  speedup=0.780x  compute_ms=2.583  overhead_ms=0.000  overhead_pct=0.0
+scalable / scale=6,epv=4  (n=64, m=256)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.851562  avg_ms=0.304  speedup=1.000x
+    OpenMP BFS               estimate=0.851562  avg_ms=0.447  speedup=0.681x
+    OpenMP Union-Find        estimate=0.851562  avg_ms=0.131  speedup=2.315x
+    OpenMP Shiloach-Vishkin  estimate=0.851562  avg_ms=0.207  speedup=1.471x
+    Serial MC BFS            estimate=0.851562  avg_ms=0.903  speedup=1.000x
+    OpenMP MC BFS            estimate=0.851562  avg_ms=0.483  speedup=1.871x
+    CUDA Union-Find          estimate=0.851562  avg_ms=0.153  speedup=1.980x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.851562  avg_ms=0.404  speedup=0.752x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.851562  avg_ms=0.866  speedup=1.043x  compute_ms=0.866  overhead_ms=0.000  overhead_pct=0.0
+scalable / scale=7,epv=4  (n=128, m=512)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.726562  avg_ms=0.644  speedup=1.000x
+    OpenMP BFS               estimate=0.726562  avg_ms=1.002  speedup=0.643x
+    OpenMP Union-Find        estimate=0.726562  avg_ms=0.277  speedup=2.323x
+    OpenMP Shiloach-Vishkin  estimate=0.726562  avg_ms=0.376  speedup=1.714x
+    Serial MC BFS            estimate=0.726562  avg_ms=1.534  speedup=1.000x
+    OpenMP MC BFS            estimate=0.726562  avg_ms=0.813  speedup=1.887x
+    CUDA Union-Find          estimate=0.726562  avg_ms=0.193  speedup=3.337x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.726562  avg_ms=0.417  speedup=1.545x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.726562  avg_ms=1.261  speedup=1.217x  compute_ms=1.260  overhead_ms=0.000  overhead_pct=0.0
+real / lattice_10x1000.txt  (n=10000, m=18990)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.699219  avg_ms=22.537  speedup=1.000x
+    OpenMP BFS               estimate=0.699219  avg_ms=37.789  speedup=0.596x
+    OpenMP Union-Find        estimate=0.699219  avg_ms=3.066  speedup=7.351x
+    OpenMP Shiloach-Vishkin  estimate=0.699219  avg_ms=5.370  speedup=4.197x
+    Serial MC BFS            estimate=0.699219  avg_ms=145.440  speedup=1.000x
+    OpenMP MC BFS            estimate=0.699219  avg_ms=41.839  speedup=3.476x
+    CUDA Union-Find          estimate=0.699219  avg_ms=45.992  speedup=0.490x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.699219  avg_ms=38.473  speedup=0.586x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.699219  avg_ms=456.488  speedup=0.319x  compute_ms=456.487  overhead_ms=0.000  overhead_pct=0.0
+Файл: lattice_20x500.txt 
+Parallel reliability study
+  scenarios : 7
+  samples   : 256
+  repeats   : 1
+  p         : 0.950
+  OpenMP    : max_threads=12, active_threads=12
+  CUDA      : enabled
+
+random / n=64,d=4  (n=64, m=128)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.976562  avg_ms=0.349  speedup=1.000x
+    OpenMP BFS               estimate=0.976562  avg_ms=0.520  speedup=0.672x
+    OpenMP Union-Find        estimate=0.976562  avg_ms=0.080  speedup=4.366x
+    OpenMP Shiloach-Vishkin  estimate=0.976562  avg_ms=0.140  speedup=2.491x
+    Serial MC BFS            estimate=0.976562  avg_ms=1.037  speedup=1.000x
+    OpenMP MC BFS            estimate=0.976562  avg_ms=0.480  speedup=2.159x
+    CUDA Union-Find          estimate=0.976562  avg_ms=0.189  speedup=1.847x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.976562  avg_ms=0.422  speedup=0.827x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.976562  avg_ms=1.255  speedup=0.827x  compute_ms=1.255  overhead_ms=0.000  overhead_pct=0.0
+random / n=96,d=6  (n=96, m=288)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=1.000000  avg_ms=0.493  speedup=1.000x
+    OpenMP BFS               estimate=1.000000  avg_ms=0.828  speedup=0.595x
+    OpenMP Union-Find        estimate=1.000000  avg_ms=0.169  speedup=2.908x
+    OpenMP Shiloach-Vishkin  estimate=1.000000  avg_ms=0.259  speedup=1.902x
+    Serial MC BFS            estimate=1.000000  avg_ms=1.422  speedup=1.000x
+    OpenMP MC BFS            estimate=1.000000  avg_ms=0.340  speedup=4.185x
+    CUDA Union-Find          estimate=1.000000  avg_ms=0.205  speedup=2.405x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=1.000000  avg_ms=0.436  speedup=1.130x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=1.000000  avg_ms=1.075  speedup=1.323x  compute_ms=1.075  overhead_ms=0.000  overhead_pct=0.0
+lattice / 8x8  (n=64, m=112)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.984375  avg_ms=0.176  speedup=1.000x
+    OpenMP BFS               estimate=0.984375  avg_ms=0.845  speedup=0.208x
+    OpenMP Union-Find        estimate=0.984375  avg_ms=0.062  speedup=2.828x
+    OpenMP Shiloach-Vishkin  estimate=0.984375  avg_ms=0.112  speedup=1.573x
+    Serial MC BFS            estimate=0.984375  avg_ms=1.423  speedup=1.000x
+    OpenMP MC BFS            estimate=0.984375  avg_ms=0.432  speedup=3.297x
+    CUDA Union-Find          estimate=0.984375  avg_ms=0.157  speedup=1.120x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.984375  avg_ms=0.434  speedup=0.406x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.984375  avg_ms=2.498  speedup=0.570x  compute_ms=2.498  overhead_ms=0.000  overhead_pct=0.0
+lattice / 10x10  (n=100, m=180)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.980469  avg_ms=0.278  speedup=1.000x
+    OpenMP BFS               estimate=0.980469  avg_ms=1.102  speedup=0.252x
+    OpenMP Union-Find        estimate=0.980469  avg_ms=0.100  speedup=2.786x
+    OpenMP Shiloach-Vishkin  estimate=0.980469  avg_ms=0.156  speedup=1.782x
+    Serial MC BFS            estimate=0.980469  avg_ms=2.144  speedup=1.000x
+    OpenMP MC BFS            estimate=0.980469  avg_ms=0.672  speedup=3.190x
+    CUDA Union-Find          estimate=0.980469  avg_ms=0.165  speedup=1.684x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.980469  avg_ms=0.540  speedup=0.514x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.980469  avg_ms=2.807  speedup=0.764x  compute_ms=2.807  overhead_ms=0.000  overhead_pct=0.0
+scalable / scale=6,epv=4  (n=64, m=256)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.851562  avg_ms=0.343  speedup=1.000x
+    OpenMP BFS               estimate=0.851562  avg_ms=0.509  speedup=0.674x
+    OpenMP Union-Find        estimate=0.851562  avg_ms=0.136  speedup=2.532x
+    OpenMP Shiloach-Vishkin  estimate=0.851562  avg_ms=0.205  speedup=1.676x
+    Serial MC BFS            estimate=0.851562  avg_ms=0.909  speedup=1.000x
+    OpenMP MC BFS            estimate=0.851562  avg_ms=0.265  speedup=3.430x
+    CUDA Union-Find          estimate=0.851562  avg_ms=0.150  speedup=2.292x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.851562  avg_ms=0.418  speedup=0.822x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.851562  avg_ms=0.860  speedup=1.058x  compute_ms=0.860  overhead_ms=0.000  overhead_pct=0.0
+scalable / scale=7,epv=4  (n=128, m=512)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.726562  avg_ms=0.651  speedup=1.000x
+    OpenMP BFS               estimate=0.726562  avg_ms=0.966  speedup=0.674x
+    OpenMP Union-Find        estimate=0.726562  avg_ms=0.282  speedup=2.311x
+    OpenMP Shiloach-Vishkin  estimate=0.726562  avg_ms=0.421  speedup=1.546x
+    Serial MC BFS            estimate=0.726562  avg_ms=1.849  speedup=1.000x
+    OpenMP MC BFS            estimate=0.726562  avg_ms=0.439  speedup=4.207x
+    CUDA Union-Find          estimate=0.726562  avg_ms=0.232  speedup=2.807x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.726562  avg_ms=0.428  speedup=1.521x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.726562  avg_ms=1.312  speedup=1.408x  compute_ms=1.312  overhead_ms=0.000  overhead_pct=0.0
+real / lattice_20x500.txt  (n=10000, m=19480)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.855469  avg_ms=21.006  speedup=1.000x
+    OpenMP BFS               estimate=0.855469  avg_ms=24.291  speedup=0.865x
+    OpenMP Union-Find        estimate=0.855469  avg_ms=5.067  speedup=4.145x
+    OpenMP Shiloach-Vishkin  estimate=0.855469  avg_ms=8.980  speedup=2.339x
+    Serial MC BFS            estimate=0.855469  avg_ms=117.778  speedup=1.000x
+    OpenMP MC BFS            estimate=0.855469  avg_ms=30.208  speedup=3.899x
+    CUDA Union-Find          estimate=0.855469  avg_ms=30.273  speedup=0.694x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.855469  avg_ms=24.700  speedup=0.850x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.855469  avg_ms=209.095  speedup=0.563x  compute_ms=209.095  overhead_ms=0.000  overhead_pct=0.0
+Файл: lattice_40x250.txt 
+Parallel reliability study
+  scenarios : 7
+  samples   : 256
+  repeats   : 1
+  p         : 0.950
+  OpenMP    : max_threads=12, active_threads=12
+  CUDA      : enabled
+
+random / n=64,d=4  (n=64, m=128)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.976562  avg_ms=0.334  speedup=1.000x
+    OpenMP BFS               estimate=0.976562  avg_ms=0.492  speedup=0.678x
+    OpenMP Union-Find        estimate=0.976562  avg_ms=0.083  speedup=4.022x
+    OpenMP Shiloach-Vishkin  estimate=0.976562  avg_ms=0.139  speedup=2.405x
+    Serial MC BFS            estimate=0.976562  avg_ms=1.123  speedup=1.000x
+    OpenMP MC BFS            estimate=0.976562  avg_ms=0.462  speedup=2.428x
+    CUDA Union-Find          estimate=0.976562  avg_ms=0.223  speedup=1.500x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.976562  avg_ms=0.515  speedup=0.648x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.976562  avg_ms=1.630  speedup=0.689x  compute_ms=1.630  overhead_ms=0.000  overhead_pct=0.0
+random / n=96,d=6  (n=96, m=288)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=1.000000  avg_ms=0.505  speedup=1.000x
+    OpenMP BFS               estimate=1.000000  avg_ms=0.702  speedup=0.720x
+    OpenMP Union-Find        estimate=1.000000  avg_ms=0.172  speedup=2.928x
+    OpenMP Shiloach-Vishkin  estimate=1.000000  avg_ms=0.261  speedup=1.934x
+    Serial MC BFS            estimate=1.000000  avg_ms=1.426  speedup=1.000x
+    OpenMP MC BFS            estimate=1.000000  avg_ms=0.333  speedup=4.281x
+    CUDA Union-Find          estimate=1.000000  avg_ms=0.203  speedup=2.493x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=1.000000  avg_ms=0.399  speedup=1.265x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=1.000000  avg_ms=1.052  speedup=1.356x  compute_ms=1.052  overhead_ms=0.000  overhead_pct=0.0
+lattice / 8x8  (n=64, m=112)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.984375  avg_ms=0.178  speedup=1.000x
+    OpenMP BFS               estimate=0.984375  avg_ms=0.861  speedup=0.207x
+    OpenMP Union-Find        estimate=0.984375  avg_ms=0.066  speedup=2.715x
+    OpenMP Shiloach-Vishkin  estimate=0.984375  avg_ms=0.114  speedup=1.559x
+    Serial MC BFS            estimate=0.984375  avg_ms=1.318  speedup=1.000x
+    OpenMP MC BFS            estimate=0.984375  avg_ms=0.788  speedup=1.673x
+    CUDA Union-Find          estimate=0.984375  avg_ms=0.142  speedup=1.252x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.984375  avg_ms=0.379  speedup=0.471x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.984375  avg_ms=2.132  speedup=0.618x  compute_ms=2.132  overhead_ms=0.000  overhead_pct=0.0
+lattice / 10x10  (n=100, m=180)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.980469  avg_ms=0.265  speedup=1.000x
+    OpenMP BFS               estimate=0.980469  avg_ms=0.960  speedup=0.276x
+    OpenMP Union-Find        estimate=0.980469  avg_ms=0.088  speedup=3.021x
+    OpenMP Shiloach-Vishkin  estimate=0.980469  avg_ms=0.154  speedup=1.718x
+    Serial MC BFS            estimate=0.980469  avg_ms=2.073  speedup=1.000x
+    OpenMP MC BFS            estimate=0.980469  avg_ms=0.601  speedup=3.448x
+    CUDA Union-Find          estimate=0.980469  avg_ms=0.148  speedup=1.796x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.980469  avg_ms=0.521  speedup=0.509x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.980469  avg_ms=2.855  speedup=0.726x  compute_ms=2.855  overhead_ms=0.000  overhead_pct=0.0
+scalable / scale=6,epv=4  (n=64, m=256)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.851562  avg_ms=0.313  speedup=1.000x
+    OpenMP BFS               estimate=0.851562  avg_ms=0.486  speedup=0.644x
+    OpenMP Union-Find        estimate=0.851562  avg_ms=0.137  speedup=2.289x
+    OpenMP Shiloach-Vishkin  estimate=0.851562  avg_ms=0.204  speedup=1.532x
+    Serial MC BFS            estimate=0.851562  avg_ms=0.913  speedup=1.000x
+    OpenMP MC BFS            estimate=0.851562  avg_ms=0.347  speedup=2.629x
+    CUDA Union-Find          estimate=0.851562  avg_ms=0.157  speedup=1.994x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.851562  avg_ms=0.428  speedup=0.732x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.851562  avg_ms=0.888  speedup=1.028x  compute_ms=0.888  overhead_ms=0.000  overhead_pct=0.0
+scalable / scale=7,epv=4  (n=128, m=512)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.726562  avg_ms=0.667  speedup=1.000x
+    OpenMP BFS               estimate=0.726562  avg_ms=1.140  speedup=0.585x
+    OpenMP Union-Find        estimate=0.726562  avg_ms=0.278  speedup=2.404x
+    OpenMP Shiloach-Vishkin  estimate=0.726562  avg_ms=0.353  speedup=1.890x
+    Serial MC BFS            estimate=0.726562  avg_ms=1.552  speedup=1.000x
+    OpenMP MC BFS            estimate=0.726562  avg_ms=0.443  speedup=3.507x
+    CUDA Union-Find          estimate=0.726562  avg_ms=0.240  speedup=2.778x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.726562  avg_ms=0.459  speedup=1.452x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.726562  avg_ms=1.226  speedup=1.266x  compute_ms=1.226  overhead_ms=0.000  overhead_pct=0.0
+real / lattice_40x250.txt  (n=10000, m=19710)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.867188  avg_ms=29.449  speedup=1.000x
+    OpenMP BFS               estimate=0.867188  avg_ms=18.282  speedup=1.611x
+    OpenMP Union-Find        estimate=0.867188  avg_ms=2.948  speedup=9.991x
+    OpenMP Shiloach-Vishkin  estimate=0.867188  avg_ms=5.310  speedup=5.546x
+    Serial MC BFS            estimate=0.867188  avg_ms=94.280  speedup=1.000x
+    OpenMP MC BFS            estimate=0.867188  avg_ms=22.995  speedup=4.100x
+    CUDA Union-Find          estimate=0.867188  avg_ms=18.099  speedup=1.627x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.867188  avg_ms=9.644  speedup=3.053x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.867188  avg_ms=79.463  speedup=1.186x  compute_ms=79.463  overhead_ms=0.000  overhead_pct=0.0
+Файл: lattice_5x5000.txt 
+Parallel reliability study
+  scenarios : 7
+  samples   : 256
+  repeats   : 1
+  p         : 0.950
+  OpenMP    : max_threads=12, active_threads=12
+  CUDA      : enabled
+
+random / n=64,d=4  (n=64, m=128)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.976562  avg_ms=0.357  speedup=1.000x
+    OpenMP BFS               estimate=0.976562  avg_ms=0.564  speedup=0.633x
+    OpenMP Union-Find        estimate=0.976562  avg_ms=0.043  speedup=8.209x
+    OpenMP Shiloach-Vishkin  estimate=0.976562  avg_ms=0.077  speedup=4.626x
+    Serial MC BFS            estimate=0.976562  avg_ms=1.068  speedup=1.000x
+    OpenMP MC BFS            estimate=0.976562  avg_ms=0.514  speedup=2.077x
+    CUDA Union-Find          estimate=0.976562  avg_ms=0.210  speedup=1.697x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.976562  avg_ms=0.430  speedup=0.831x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.976562  avg_ms=1.239  speedup=0.862x  compute_ms=1.239  overhead_ms=0.000  overhead_pct=0.0
+random / n=96,d=6  (n=96, m=288)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=1.000000  avg_ms=0.497  speedup=1.000x
+    OpenMP BFS               estimate=1.000000  avg_ms=0.611  speedup=0.814x
+    OpenMP Union-Find        estimate=1.000000  avg_ms=0.136  speedup=3.665x
+    OpenMP Shiloach-Vishkin  estimate=1.000000  avg_ms=0.214  speedup=2.326x
+    Serial MC BFS            estimate=1.000000  avg_ms=1.416  speedup=1.000x
+    OpenMP MC BFS            estimate=1.000000  avg_ms=0.537  speedup=2.635x
+    CUDA Union-Find          estimate=1.000000  avg_ms=0.185  speedup=2.682x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=1.000000  avg_ms=0.424  speedup=1.172x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=1.000000  avg_ms=0.990  speedup=1.430x  compute_ms=0.990  overhead_ms=0.000  overhead_pct=0.0
+lattice / 8x8  (n=64, m=112)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.984375  avg_ms=0.176  speedup=1.000x
+    OpenMP BFS               estimate=0.984375  avg_ms=0.556  speedup=0.317x
+    OpenMP Union-Find        estimate=0.984375  avg_ms=0.054  speedup=3.231x
+    OpenMP Shiloach-Vishkin  estimate=0.984375  avg_ms=0.064  speedup=2.747x
+    Serial MC BFS            estimate=0.984375  avg_ms=1.389  speedup=1.000x
+    OpenMP MC BFS            estimate=0.984375  avg_ms=0.497  speedup=2.795x
+    CUDA Union-Find          estimate=0.984375  avg_ms=0.141  speedup=1.250x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.984375  avg_ms=0.401  speedup=0.439x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.984375  avg_ms=2.162  speedup=0.642x  compute_ms=2.162  overhead_ms=0.000  overhead_pct=0.0
+lattice / 10x10  (n=100, m=180)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.980469  avg_ms=0.271  speedup=1.000x
+    OpenMP BFS               estimate=0.980469  avg_ms=0.996  speedup=0.272x
+    OpenMP Union-Find        estimate=0.980469  avg_ms=0.086  speedup=3.161x
+    OpenMP Shiloach-Vishkin  estimate=0.980469  avg_ms=0.135  speedup=2.006x
+    Serial MC BFS            estimate=0.980469  avg_ms=2.075  speedup=1.000x
+    OpenMP MC BFS            estimate=0.980469  avg_ms=0.651  speedup=3.189x
+    CUDA Union-Find          estimate=0.980469  avg_ms=0.152  speedup=1.780x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.980469  avg_ms=0.484  speedup=0.561x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.980469  avg_ms=2.505  speedup=0.828x  compute_ms=2.505  overhead_ms=0.000  overhead_pct=0.0
+scalable / scale=6,epv=4  (n=64, m=256)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.851562  avg_ms=0.322  speedup=1.000x
+    OpenMP BFS               estimate=0.851562  avg_ms=0.485  speedup=0.665x
+    OpenMP Union-Find        estimate=0.851562  avg_ms=0.149  speedup=2.156x
+    OpenMP Shiloach-Vishkin  estimate=0.851562  avg_ms=0.219  speedup=1.471x
+    Serial MC BFS            estimate=0.851562  avg_ms=0.915  speedup=1.000x
+    OpenMP MC BFS            estimate=0.851562  avg_ms=0.283  speedup=3.231x
+    CUDA Union-Find          estimate=0.851562  avg_ms=0.155  speedup=2.074x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.851562  avg_ms=0.412  speedup=0.783x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.851562  avg_ms=0.832  speedup=1.101x  compute_ms=0.832  overhead_ms=0.000  overhead_pct=0.0
+scalable / scale=7,epv=4  (n=128, m=512)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.726562  avg_ms=0.758  speedup=1.000x
+    OpenMP BFS               estimate=0.726562  avg_ms=0.846  speedup=0.896x
+    OpenMP Union-Find        estimate=0.726562  avg_ms=0.247  speedup=3.065x
+    OpenMP Shiloach-Vishkin  estimate=0.726562  avg_ms=0.345  speedup=2.199x
+    Serial MC BFS            estimate=0.726562  avg_ms=1.576  speedup=1.000x
+    OpenMP MC BFS            estimate=0.726562  avg_ms=0.814  speedup=1.936x
+    CUDA Union-Find          estimate=0.726562  avg_ms=0.215  speedup=3.527x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.726562  avg_ms=0.554  speedup=1.368x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.726562  avg_ms=1.142  speedup=1.380x  compute_ms=1.142  overhead_ms=0.000  overhead_pct=0.0
+real / lattice_5x5000.txt  (n=10000, m=14998)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.000000  avg_ms=1.414  speedup=1.000x
+    OpenMP BFS               estimate=0.000000  avg_ms=12.315  speedup=0.115x
+    OpenMP Union-Find        estimate=0.000000  avg_ms=3.929  speedup=0.360x
+    OpenMP Shiloach-Vishkin  estimate=0.000000  avg_ms=7.165  speedup=0.197x
+    Serial MC BFS            estimate=0.000000  avg_ms=16.862  speedup=1.000x
+    OpenMP MC BFS            estimate=0.000000  avg_ms=16.018  speedup=1.053x
+    CUDA Union-Find          estimate=0.000000  avg_ms=5.580  speedup=0.253x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.000000  avg_ms=7.823  speedup=0.181x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.000000  avg_ms=358.451  speedup=0.047x  compute_ms=358.451  overhead_ms=0.000  overhead_pct=0.0
+Файл: sf_100k_m3.txt 
+Parallel reliability study
+  scenarios : 7
+  samples   : 256
+  repeats   : 1
+  p         : 0.950
+  OpenMP    : max_threads=12, active_threads=12
+  CUDA      : enabled
+
+random / n=64,d=4  (n=64, m=128)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.976562  avg_ms=0.366  speedup=1.000x
+    OpenMP BFS               estimate=0.976562  avg_ms=0.633  speedup=0.578x
+    OpenMP Union-Find        estimate=0.976562  avg_ms=0.212  speedup=1.729x
+    OpenMP Shiloach-Vishkin  estimate=0.976562  avg_ms=0.140  speedup=2.618x
+    Serial MC BFS            estimate=0.976562  avg_ms=1.051  speedup=1.000x
+    OpenMP MC BFS            estimate=0.976562  avg_ms=0.472  speedup=2.224x
+    CUDA Union-Find          estimate=0.976562  avg_ms=0.232  speedup=1.577x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.976562  avg_ms=0.433  speedup=0.844x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.976562  avg_ms=1.473  speedup=0.713x  compute_ms=1.473  overhead_ms=0.000  overhead_pct=0.0
+random / n=96,d=6  (n=96, m=288)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=1.000000  avg_ms=0.492  speedup=1.000x
+    OpenMP BFS               estimate=1.000000  avg_ms=0.750  speedup=0.655x
+    OpenMP Union-Find        estimate=1.000000  avg_ms=0.172  speedup=2.856x
+    OpenMP Shiloach-Vishkin  estimate=1.000000  avg_ms=0.258  speedup=1.905x
+    Serial MC BFS            estimate=1.000000  avg_ms=1.520  speedup=1.000x
+    OpenMP MC BFS            estimate=1.000000  avg_ms=0.599  speedup=2.536x
+    CUDA Union-Find          estimate=1.000000  avg_ms=0.200  speedup=2.453x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=1.000000  avg_ms=0.402  speedup=1.223x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=1.000000  avg_ms=1.091  speedup=1.394x  compute_ms=1.090  overhead_ms=0.000  overhead_pct=0.0
+lattice / 8x8  (n=64, m=112)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.984375  avg_ms=0.177  speedup=1.000x
+    OpenMP BFS               estimate=0.984375  avg_ms=0.753  speedup=0.235x
+    OpenMP Union-Find        estimate=0.984375  avg_ms=0.066  speedup=2.701x
+    OpenMP Shiloach-Vishkin  estimate=0.984375  avg_ms=0.110  speedup=1.610x
+    Serial MC BFS            estimate=0.984375  avg_ms=1.427  speedup=1.000x
+    OpenMP MC BFS            estimate=0.984375  avg_ms=0.814  speedup=1.752x
+    CUDA Union-Find          estimate=0.984375  avg_ms=0.131  speedup=1.352x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.984375  avg_ms=0.430  speedup=0.411x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.984375  avg_ms=2.076  speedup=0.687x  compute_ms=2.076  overhead_ms=0.000  overhead_pct=0.0
+lattice / 10x10  (n=100, m=180)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.980469  avg_ms=0.261  speedup=1.000x
+    OpenMP BFS               estimate=0.980469  avg_ms=0.625  speedup=0.417x
+    OpenMP Union-Find        estimate=0.980469  avg_ms=0.085  speedup=3.077x
+    OpenMP Shiloach-Vishkin  estimate=0.980469  avg_ms=0.148  speedup=1.756x
+    Serial MC BFS            estimate=0.980469  avg_ms=2.084  speedup=1.000x
+    OpenMP MC BFS            estimate=0.980469  avg_ms=1.079  speedup=1.932x
+    CUDA Union-Find          estimate=0.980469  avg_ms=0.148  speedup=1.764x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.980469  avg_ms=0.466  speedup=0.560x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.980469  avg_ms=2.643  speedup=0.789x  compute_ms=2.643  overhead_ms=0.000  overhead_pct=0.0
+scalable / scale=6,epv=4  (n=64, m=256)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.851562  avg_ms=0.307  speedup=1.000x
+    OpenMP BFS               estimate=0.851562  avg_ms=0.477  speedup=0.643x
+    OpenMP Union-Find        estimate=0.851562  avg_ms=0.133  speedup=2.298x
+    OpenMP Shiloach-Vishkin  estimate=0.851562  avg_ms=0.197  speedup=1.560x
+    Serial MC BFS            estimate=0.851562  avg_ms=0.898  speedup=1.000x
+    OpenMP MC BFS            estimate=0.851562  avg_ms=0.510  speedup=1.760x
+    CUDA Union-Find          estimate=0.851562  avg_ms=0.154  speedup=1.987x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.851562  avg_ms=0.401  speedup=0.765x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.851562  avg_ms=0.818  speedup=1.097x  compute_ms=0.818  overhead_ms=0.000  overhead_pct=0.0
+scalable / scale=7,epv=4  (n=128, m=512)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.726562  avg_ms=0.662  speedup=1.000x
+    OpenMP BFS               estimate=0.726562  avg_ms=1.016  speedup=0.651x
+    OpenMP Union-Find        estimate=0.726562  avg_ms=0.492  speedup=1.344x
+    OpenMP Shiloach-Vishkin  estimate=0.726562  avg_ms=0.358  speedup=1.849x
+    Serial MC BFS            estimate=0.726562  avg_ms=1.681  speedup=1.000x
+    OpenMP MC BFS            estimate=0.726562  avg_ms=0.649  speedup=2.591x
+    CUDA Union-Find          estimate=0.726562  avg_ms=0.195  speedup=3.400x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.726562  avg_ms=0.386  speedup=1.714x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.726562  avg_ms=1.075  speedup=1.564x  compute_ms=1.075  overhead_ms=0.000  overhead_pct=0.0
+real / sf_100k_m3.txt  (n=100000, m=299994)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.000000  avg_ms=1166.886  speedup=1.000x
+    OpenMP BFS               estimate=0.000000  avg_ms=542.754  speedup=2.150x
+    OpenMP Union-Find        estimate=0.000000  avg_ms=46.060  speedup=25.334x
+    OpenMP Shiloach-Vishkin  estimate=0.000000  avg_ms=83.692  speedup=13.943x
+    Serial MC BFS            estimate=0.000000  avg_ms=1989.031  speedup=1.000x
+    OpenMP MC BFS            estimate=0.000000  avg_ms=535.316  speedup=3.716x
+    CUDA Union-Find          estimate=0.000000  avg_ms=19.243  speedup=60.639x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.000000  avg_ms=46.368  speedup=25.166x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.000000  avg_ms=157.839  speedup=12.602x  compute_ms=157.839  overhead_ms=0.000  overhead_pct=0.0
+Файл: sf_10k_m10.txt 
+Parallel reliability study
+  scenarios : 7
+  samples   : 256
+  repeats   : 1
+  p         : 0.950
+  OpenMP    : max_threads=12, active_threads=12
+  CUDA      : enabled
+
+random / n=64,d=4  (n=64, m=128)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.976562  avg_ms=0.326  speedup=1.000x
+    OpenMP BFS               estimate=0.976562  avg_ms=0.538  speedup=0.607x
+    OpenMP Union-Find        estimate=0.976562  avg_ms=0.044  speedup=7.433x
+    OpenMP Shiloach-Vishkin  estimate=0.976562  avg_ms=0.076  speedup=4.282x
+    Serial MC BFS            estimate=0.976562  avg_ms=1.066  speedup=1.000x
+    OpenMP MC BFS            estimate=0.976562  avg_ms=0.379  speedup=2.815x
+    CUDA Union-Find          estimate=0.976562  avg_ms=0.189  speedup=1.730x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.976562  avg_ms=0.419  speedup=0.779x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.976562  avg_ms=1.218  speedup=0.875x  compute_ms=1.218  overhead_ms=0.000  overhead_pct=0.0
+random / n=96,d=6  (n=96, m=288)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=1.000000  avg_ms=0.489  speedup=1.000x
+    OpenMP BFS               estimate=1.000000  avg_ms=0.908  speedup=0.539x
+    OpenMP Union-Find        estimate=1.000000  avg_ms=0.168  speedup=2.910x
+    OpenMP Shiloach-Vishkin  estimate=1.000000  avg_ms=0.259  speedup=1.890x
+    Serial MC BFS            estimate=1.000000  avg_ms=1.356  speedup=1.000x
+    OpenMP MC BFS            estimate=1.000000  avg_ms=0.340  speedup=3.982x
+    CUDA Union-Find          estimate=1.000000  avg_ms=0.199  speedup=2.463x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=1.000000  avg_ms=0.426  speedup=1.149x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=1.000000  avg_ms=1.063  speedup=1.276x  compute_ms=1.062  overhead_ms=0.000  overhead_pct=0.0
+lattice / 8x8  (n=64, m=112)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.984375  avg_ms=0.177  speedup=1.000x
+    OpenMP BFS               estimate=0.984375  avg_ms=0.773  speedup=0.228x
+    OpenMP Union-Find        estimate=0.984375  avg_ms=0.063  speedup=2.791x
+    OpenMP Shiloach-Vishkin  estimate=0.984375  avg_ms=0.114  speedup=1.554x
+    Serial MC BFS            estimate=0.984375  avg_ms=1.430  speedup=1.000x
+    OpenMP MC BFS            estimate=0.984375  avg_ms=0.440  speedup=3.253x
+    CUDA Union-Find          estimate=0.984375  avg_ms=0.142  speedup=1.245x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.984375  avg_ms=0.423  speedup=0.417x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.984375  avg_ms=2.248  speedup=0.636x  compute_ms=2.248  overhead_ms=0.000  overhead_pct=0.0
+lattice / 10x10  (n=100, m=180)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.980469  avg_ms=0.260  speedup=1.000x
+    OpenMP BFS               estimate=0.980469  avg_ms=1.170  speedup=0.222x
+    OpenMP Union-Find        estimate=0.980469  avg_ms=0.087  speedup=2.990x
+    OpenMP Shiloach-Vishkin  estimate=0.980469  avg_ms=0.156  speedup=1.666x
+    Serial MC BFS            estimate=0.980469  avg_ms=2.009  speedup=1.000x
+    OpenMP MC BFS            estimate=0.980469  avg_ms=0.596  speedup=3.369x
+    CUDA Union-Find          estimate=0.980469  avg_ms=0.139  speedup=1.869x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.980469  avg_ms=0.606  speedup=0.429x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.980469  avg_ms=2.733  speedup=0.735x  compute_ms=2.733  overhead_ms=0.000  overhead_pct=0.0
+scalable / scale=6,epv=4  (n=64, m=256)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.851562  avg_ms=0.307  speedup=1.000x
+    OpenMP BFS               estimate=0.851562  avg_ms=0.626  speedup=0.491x
+    OpenMP Union-Find        estimate=0.851562  avg_ms=0.168  speedup=1.832x
+    OpenMP Shiloach-Vishkin  estimate=0.851562  avg_ms=0.283  speedup=1.085x
+    Serial MC BFS            estimate=0.851562  avg_ms=0.935  speedup=1.000x
+    OpenMP MC BFS            estimate=0.851562  avg_ms=0.490  speedup=1.907x
+    CUDA Union-Find          estimate=0.851562  avg_ms=0.158  speedup=1.949x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.851562  avg_ms=0.428  speedup=0.717x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.851562  avg_ms=0.878  speedup=1.066x  compute_ms=0.878  overhead_ms=0.000  overhead_pct=0.0
+scalable / scale=7,epv=4  (n=128, m=512)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.726562  avg_ms=0.651  speedup=1.000x
+    OpenMP BFS               estimate=0.726562  avg_ms=1.084  speedup=0.601x
+    OpenMP Union-Find        estimate=0.726562  avg_ms=0.283  speedup=2.301x
+    OpenMP Shiloach-Vishkin  estimate=0.726562  avg_ms=0.327  speedup=1.993x
+    Serial MC BFS            estimate=0.726562  avg_ms=1.588  speedup=1.000x
+    OpenMP MC BFS            estimate=0.726562  avg_ms=0.433  speedup=3.671x
+    CUDA Union-Find          estimate=0.726562  avg_ms=0.222  speedup=2.937x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.726562  avg_ms=0.405  speedup=1.607x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.726562  avg_ms=1.301  speedup=1.220x  compute_ms=1.301  overhead_ms=0.000  overhead_pct=0.0
+real / sf_10k_m10.txt  (n=10000, m=99945)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=1.000000  avg_ms=119.509  speedup=1.000x
+    OpenMP BFS               estimate=1.000000  avg_ms=31.924  speedup=3.744x
+    OpenMP Union-Find        estimate=1.000000  avg_ms=12.128  speedup=9.854x
+    OpenMP Shiloach-Vishkin  estimate=1.000000  avg_ms=21.145  speedup=5.652x
+    Serial MC BFS            estimate=1.000000  avg_ms=140.401  speedup=1.000x
+    OpenMP MC BFS            estimate=1.000000  avg_ms=58.691  speedup=2.392x
+    CUDA Union-Find          estimate=1.000000  avg_ms=7.062  speedup=16.922x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=1.000000  avg_ms=7.959  speedup=15.015x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=1.000000  avg_ms=16.784  speedup=8.365x  compute_ms=16.784  overhead_ms=0.000  overhead_pct=0.0
+Файл: sf_10k_m3.txt 
+Parallel reliability study
+  scenarios : 7
+  samples   : 256
+  repeats   : 1
+  p         : 0.950
+  OpenMP    : max_threads=12, active_threads=12
+  CUDA      : enabled
+
+random / n=64,d=4  (n=64, m=128)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.976562  avg_ms=0.325  speedup=1.000x
+    OpenMP BFS               estimate=0.976562  avg_ms=0.514  speedup=0.633x
+    OpenMP Union-Find        estimate=0.976562  avg_ms=0.043  speedup=7.618x
+    OpenMP Shiloach-Vishkin  estimate=0.976562  avg_ms=0.119  speedup=2.731x
+    Serial MC BFS            estimate=0.976562  avg_ms=1.063  speedup=1.000x
+    OpenMP MC BFS            estimate=0.976562  avg_ms=0.288  speedup=3.690x
+    CUDA Union-Find          estimate=0.976562  avg_ms=0.228  speedup=1.427x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.976562  avg_ms=0.689  speedup=0.472x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.976562  avg_ms=1.418  speedup=0.749x  compute_ms=1.418  overhead_ms=0.000  overhead_pct=0.0
+random / n=96,d=6  (n=96, m=288)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=1.000000  avg_ms=0.491  speedup=1.000x
+    OpenMP BFS               estimate=1.000000  avg_ms=0.745  speedup=0.659x
+    OpenMP Union-Find        estimate=1.000000  avg_ms=0.171  speedup=2.879x
+    OpenMP Shiloach-Vishkin  estimate=1.000000  avg_ms=0.258  speedup=1.905x
+    Serial MC BFS            estimate=1.000000  avg_ms=1.353  speedup=1.000x
+    OpenMP MC BFS            estimate=1.000000  avg_ms=0.351  speedup=3.853x
+    CUDA Union-Find          estimate=1.000000  avg_ms=0.200  speedup=2.459x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=1.000000  avg_ms=0.441  speedup=1.112x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=1.000000  avg_ms=1.193  speedup=1.134x  compute_ms=1.193  overhead_ms=0.000  overhead_pct=0.0
+lattice / 8x8  (n=64, m=112)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.984375  avg_ms=0.185  speedup=1.000x
+    OpenMP BFS               estimate=0.984375  avg_ms=0.807  speedup=0.230x
+    OpenMP Union-Find        estimate=0.984375  avg_ms=0.070  speedup=2.645x
+    OpenMP Shiloach-Vishkin  estimate=0.984375  avg_ms=0.109  speedup=1.696x
+    Serial MC BFS            estimate=0.984375  avg_ms=1.351  speedup=1.000x
+    OpenMP MC BFS            estimate=0.984375  avg_ms=0.778  speedup=1.737x
+    CUDA Union-Find          estimate=0.984375  avg_ms=0.160  speedup=1.157x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.984375  avg_ms=0.421  speedup=0.440x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.984375  avg_ms=6.919  speedup=0.195x  compute_ms=6.919  overhead_ms=0.000  overhead_pct=0.0
+lattice / 10x10  (n=100, m=180)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.980469  avg_ms=0.344  speedup=1.000x
+    OpenMP BFS               estimate=0.980469  avg_ms=1.116  speedup=0.308x
+    OpenMP Union-Find        estimate=0.980469  avg_ms=0.083  speedup=4.145x
+    OpenMP Shiloach-Vishkin  estimate=0.980469  avg_ms=0.136  speedup=2.534x
+    Serial MC BFS            estimate=0.980469  avg_ms=1.932  speedup=1.000x
+    OpenMP MC BFS            estimate=0.980469  avg_ms=1.104  speedup=1.749x
+    CUDA Union-Find          estimate=0.980469  avg_ms=0.168  speedup=2.049x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.980469  avg_ms=0.550  speedup=0.625x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.980469  avg_ms=3.256  speedup=0.593x  compute_ms=3.256  overhead_ms=0.000  overhead_pct=0.0
+scalable / scale=6,epv=4  (n=64, m=256)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.851562  avg_ms=0.411  speedup=1.000x
+    OpenMP BFS               estimate=0.851562  avg_ms=0.443  speedup=0.926x
+    OpenMP Union-Find        estimate=0.851562  avg_ms=0.123  speedup=3.341x
+    OpenMP Shiloach-Vishkin  estimate=0.851562  avg_ms=0.188  speedup=2.181x
+    Serial MC BFS            estimate=0.851562  avg_ms=0.927  speedup=1.000x
+    OpenMP MC BFS            estimate=0.851562  avg_ms=0.508  speedup=1.823x
+    CUDA Union-Find          estimate=0.851562  avg_ms=0.160  speedup=2.571x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.851562  avg_ms=0.398  speedup=1.031x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.851562  avg_ms=0.936  speedup=0.991x  compute_ms=0.936  overhead_ms=0.000  overhead_pct=0.0
+scalable / scale=7,epv=4  (n=128, m=512)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.726562  avg_ms=0.862  speedup=1.000x
+    OpenMP BFS               estimate=0.726562  avg_ms=1.584  speedup=0.544x
+    OpenMP Union-Find        estimate=0.726562  avg_ms=0.253  speedup=3.410x
+    OpenMP Shiloach-Vishkin  estimate=0.726562  avg_ms=0.351  speedup=2.456x
+    Serial MC BFS            estimate=0.726562  avg_ms=1.547  speedup=1.000x
+    OpenMP MC BFS            estimate=0.726562  avg_ms=0.788  speedup=1.964x
+    CUDA Union-Find          estimate=0.726562  avg_ms=0.567  speedup=1.521x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.726562  avg_ms=0.464  speedup=1.857x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.726562  avg_ms=1.371  speedup=1.128x  compute_ms=1.371  overhead_ms=0.000  overhead_pct=0.0
+real / sf_10k_m3.txt  (n=10000, m=29994)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.605469  avg_ms=65.735  speedup=1.000x
+    OpenMP BFS               estimate=0.605469  avg_ms=13.233  speedup=4.967x
+    OpenMP Union-Find        estimate=0.605469  avg_ms=3.982  speedup=16.506x
+    OpenMP Shiloach-Vishkin  estimate=0.605469  avg_ms=7.195  speedup=9.136x
+    Serial MC BFS            estimate=0.605469  avg_ms=88.866  speedup=1.000x
+    OpenMP MC BFS            estimate=0.605469  avg_ms=19.142  speedup=4.643x
+    CUDA Union-Find          estimate=0.605469  avg_ms=2.942  speedup=22.343x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.605469  avg_ms=6.216  speedup=10.575x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.605469  avg_ms=15.588  speedup=5.701x  compute_ms=15.588  overhead_ms=0.000  overhead_pct=0.0
+Файл: sf_1k_m3.txt 
+Parallel reliability study
+  scenarios : 7
+  samples   : 256
+  repeats   : 1
+  p         : 0.950
+  OpenMP    : max_threads=12, active_threads=12
+  CUDA      : enabled
+
+random / n=64,d=4  (n=64, m=128)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.976562  avg_ms=0.354  speedup=1.000x
+    OpenMP BFS               estimate=0.976562  avg_ms=0.473  speedup=0.747x
+    OpenMP Union-Find        estimate=0.976562  avg_ms=0.055  speedup=6.384x
+    OpenMP Shiloach-Vishkin  estimate=0.976562  avg_ms=0.078  speedup=4.511x
+    Serial MC BFS            estimate=0.976562  avg_ms=1.072  speedup=1.000x
+    OpenMP MC BFS            estimate=0.976562  avg_ms=0.279  speedup=3.842x
+    CUDA Union-Find          estimate=0.976562  avg_ms=0.241  speedup=1.470x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.976562  avg_ms=0.498  speedup=0.710x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.976562  avg_ms=1.547  speedup=0.693x  compute_ms=1.547  overhead_ms=0.000  overhead_pct=0.0
+random / n=96,d=6  (n=96, m=288)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=1.000000  avg_ms=0.626  speedup=1.000x
+    OpenMP BFS               estimate=1.000000  avg_ms=0.457  speedup=1.371x
+    OpenMP Union-Find        estimate=1.000000  avg_ms=0.090  speedup=6.966x
+    OpenMP Shiloach-Vishkin  estimate=1.000000  avg_ms=0.122  speedup=5.120x
+    Serial MC BFS            estimate=1.000000  avg_ms=1.349  speedup=1.000x
+    OpenMP MC BFS            estimate=1.000000  avg_ms=0.341  speedup=3.962x
+    CUDA Union-Find          estimate=1.000000  avg_ms=0.212  speedup=2.957x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=1.000000  avg_ms=0.452  speedup=1.385x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=1.000000  avg_ms=1.200  speedup=1.125x  compute_ms=1.199  overhead_ms=0.000  overhead_pct=0.0
+lattice / 8x8  (n=64, m=112)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.984375  avg_ms=0.270  speedup=1.000x
+    OpenMP BFS               estimate=0.984375  avg_ms=0.465  speedup=0.581x
+    OpenMP Union-Find        estimate=0.984375  avg_ms=0.121  speedup=2.238x
+    OpenMP Shiloach-Vishkin  estimate=0.984375  avg_ms=0.112  speedup=2.419x
+    Serial MC BFS            estimate=0.984375  avg_ms=1.377  speedup=1.000x
+    OpenMP MC BFS            estimate=0.984375  avg_ms=0.438  speedup=3.143x
+    CUDA Union-Find          estimate=0.984375  avg_ms=0.150  speedup=1.800x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.984375  avg_ms=0.419  speedup=0.645x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.984375  avg_ms=2.872  speedup=0.479x  compute_ms=2.872  overhead_ms=0.000  overhead_pct=0.0
+lattice / 10x10  (n=100, m=180)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.980469  avg_ms=0.262  speedup=1.000x
+    OpenMP BFS               estimate=0.980469  avg_ms=1.049  speedup=0.250x
+    OpenMP Union-Find        estimate=0.980469  avg_ms=0.047  speedup=5.534x
+    OpenMP Shiloach-Vishkin  estimate=0.980469  avg_ms=0.092  speedup=2.848x
+    Serial MC BFS            estimate=0.980469  avg_ms=2.014  speedup=1.000x
+    OpenMP MC BFS            estimate=0.980469  avg_ms=0.614  speedup=3.280x
+    CUDA Union-Find          estimate=0.980469  avg_ms=0.163  speedup=1.613x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.980469  avg_ms=0.510  speedup=0.514x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.980469  avg_ms=2.934  speedup=0.687x  compute_ms=2.934  overhead_ms=0.000  overhead_pct=0.0
+scalable / scale=6,epv=4  (n=64, m=256)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.851562  avg_ms=0.352  speedup=1.000x
+    OpenMP BFS               estimate=0.851562  avg_ms=0.950  speedup=0.370x
+    OpenMP Union-Find        estimate=0.851562  avg_ms=0.167  speedup=2.110x
+    OpenMP Shiloach-Vishkin  estimate=0.851562  avg_ms=0.214  speedup=1.640x
+    Serial MC BFS            estimate=0.851562  avg_ms=1.167  speedup=1.000x
+    OpenMP MC BFS            estimate=0.851562  avg_ms=0.282  speedup=4.144x
+    CUDA Union-Find          estimate=0.851562  avg_ms=0.174  speedup=2.022x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.851562  avg_ms=0.438  speedup=0.803x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.851562  avg_ms=0.917  speedup=1.274x  compute_ms=0.916  overhead_ms=0.000  overhead_pct=0.0
+scalable / scale=7,epv=4  (n=128, m=512)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.726562  avg_ms=0.651  speedup=1.000x
+    OpenMP BFS               estimate=0.726562  avg_ms=1.171  speedup=0.556x
+    OpenMP Union-Find        estimate=0.726562  avg_ms=0.294  speedup=2.213x
+    OpenMP Shiloach-Vishkin  estimate=0.726562  avg_ms=0.440  speedup=1.480x
+    Serial MC BFS            estimate=0.726562  avg_ms=1.594  speedup=1.000x
+    OpenMP MC BFS            estimate=0.726562  avg_ms=0.441  speedup=3.619x
+    CUDA Union-Find          estimate=0.726562  avg_ms=0.249  speedup=2.614x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.726562  avg_ms=0.502  speedup=1.297x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.726562  avg_ms=1.256  speedup=1.269x  compute_ms=1.256  overhead_ms=0.000  overhead_pct=0.0
+real / sf_1k_m3.txt  (n=1000, m=2994)
+  Monte Carlo exact reliability
+    Serial BFS               estimate=0.960938  avg_ms=5.535  speedup=1.000x
+    OpenMP BFS               estimate=0.960938  avg_ms=2.657  speedup=2.083x
+    OpenMP Union-Find        estimate=0.960938  avg_ms=0.479  speedup=11.543x
+    OpenMP Shiloach-Vishkin  estimate=0.960938  avg_ms=1.128  speedup=4.907x
+    Serial MC BFS            estimate=0.960938  avg_ms=8.565  speedup=1.000x
+    OpenMP MC BFS            estimate=0.960938  avg_ms=1.839  speedup=4.657x
+    CUDA Union-Find          estimate=0.960938  avg_ms=0.467  speedup=11.847x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA Shiloach-Vishkin    estimate=0.960938  avg_ms=0.938  speedup=5.903x  compute_ms=0.000  overhead_ms=0.000  overhead_pct=0.0
+    CUDA MC BFS              estimate=0.960938  avg_ms=4.169  speedup=2.055x  compute_ms=4.169  overhead_ms=0.000  overhead_pct=0.0
